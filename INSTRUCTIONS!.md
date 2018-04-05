@@ -1,4 +1,4 @@
-#READ ALL INSTRUCTIONS CAREFULLY!
+READ ALL INSTRUCTIONS CAREFULLY!
 --------------------------------
 The week of 4/9 reviewers are:
 
